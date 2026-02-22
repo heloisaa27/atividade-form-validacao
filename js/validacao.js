@@ -54,6 +54,14 @@ const mensagensDeErro = {
     },
     estado: {
         valueMissing: 'O campo de estado não pode estar vazio.'
+    },
+    telefone: {
+        valueMissing: 'O campo de telefone não pode estar vazio.',
+        patternMismatch: 'O telefone digitado não é válido.'
+    },
+    instagram: {
+        valueMissing: 'O campo de instagram não pode estar vazio.',
+        patternMismatch: 'O intagram digitado não é válido.'
     }
 }
 
